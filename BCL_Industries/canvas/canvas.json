@@ -1,0 +1,218 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-18T20:05:00Z"
+ },
+ "title": "BCL Industries \u2014 Equity Research Initiation",
+ "launch": {
+  "view": "canvas",
+  "page": "report"
+ },
+ "pages": [
+  {
+   "id": "report",
+   "name": "Full report"
+  },
+  {
+   "id": "tearsheet",
+   "name": "Tearsheet"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "01 \u00b7 Cover",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P02-Summary.dc.html": {
+   "x": 874,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "02 \u00b7 Summary",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P03-Snapshot.dc.html": {
+   "x": 1748,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "03 \u00b7 Snapshot",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P04-Model.dc.html": {
+   "x": 2622,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "04 \u00b7 Model",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P05-Industry.dc.html": {
+   "x": 3496,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "05 \u00b7 Industry",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P06-Feedstock.dc.html": {
+   "x": 4370,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "06 \u00b7 Feedstock",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P07-Distillery.dc.html": {
+   "x": 0,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "07 \u00b7 Distillery",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P08-Segments.dc.html": {
+   "x": 874,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "08 \u00b7 Segments",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P09-History.dc.html": {
+   "x": 1748,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "09 \u00b7 History",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P10-Balance.dc.html": {
+   "x": 2622,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "10 \u00b7 Balance",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P11-Forecasts.dc.html": {
+   "x": 3496,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "11 \u00b7 Forecasts",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P12-Valuation.dc.html": {
+   "x": 4370,
+   "y": 1243,
+   "w": 794,
+   "h": 1123,
+   "title": "12 \u00b7 Valuation",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P13-DCF.dc.html": {
+   "x": 0,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "13 \u00b7 DCF",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P14-Scenarios.dc.html": {
+   "x": 874,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "14 \u00b7 Scenarios",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P15-Technicals.dc.html": {
+   "x": 1748,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "15 \u00b7 Technicals",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P16-Governance.dc.html": {
+   "x": 2622,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "16 \u00b7 Governance",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P17-Risks.dc.html": {
+   "x": 3496,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "17 \u00b7 Risks",
+   "page": "report",
+   "paper": "a4"
+  },
+  "P18-Final.dc.html": {
+   "x": 4370,
+   "y": 2486,
+   "w": 794,
+   "h": 1123,
+   "title": "18 \u00b7 Final",
+   "page": "report",
+   "paper": "a4"
+  },
+  "Tearsheet.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "title": "Tearsheet",
+   "page": "tearsheet",
+   "paper": "a4"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "P02-Summary.dc.html",
+  "P03-Snapshot.dc.html",
+  "P04-Model.dc.html",
+  "P05-Industry.dc.html",
+  "P06-Feedstock.dc.html",
+  "P07-Distillery.dc.html",
+  "P08-Segments.dc.html",
+  "P09-History.dc.html",
+  "P10-Balance.dc.html",
+  "P11-Forecasts.dc.html",
+  "P12-Valuation.dc.html",
+  "P13-DCF.dc.html",
+  "P14-Scenarios.dc.html",
+  "P15-Technicals.dc.html",
+  "P16-Governance.dc.html",
+  "P17-Risks.dc.html",
+  "P18-Final.dc.html",
+  "Tearsheet.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}
